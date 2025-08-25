@@ -11,7 +11,7 @@ This project was built as part of a Udemy course and expanded with my own touche
   - If they roll **2–6**, the value is added to their turn score.  
   - If they roll **1**, they lose all points accumulated in that turn and it becomes the other player's turn.  
 - A player can **“hold”** at any time to bank their turn score into their total score.  
-- The first player to reach **100 points** (or any chosen target) wins.  
+- The first player to reach **100 points** wins.  
 
 ---
 
